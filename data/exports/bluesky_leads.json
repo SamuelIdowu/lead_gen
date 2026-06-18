@@ -1,0 +1,464 @@
+[
+  {
+    "id": "VrFr2zaEOomlRjeo__EPD",
+    "source": "bluesky",
+    "sourceId": "bafyreievlehcqdyy6yls2tvv4ztwdifnnnogwawcssuvndn5ssghq3wpru",
+    "sourceUrl": "https://bsky.app/profile/sfarmer66.bsky.social/post/3moj4mjrv342s",
+    "author": "sfarmer66.bsky.social",
+    "title": "Post by Steve",
+    "content": "Building in public at 60 is not about pretending everything is polished.\n\nIt is showing the code, the logs, the fixes, the awkward parts, and the decisions that make the product real.\n\nhttps://predictandprofit.io/\n\n#BuildInPublic #Python",
+    "score": 17.2,
+    "matchedKeywords": [
+      "building in public",
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:10:01.000Z"
+  },
+  {
+    "id": "e1y4SrprUjV7y_G2f68n5",
+    "source": "bluesky",
+    "sourceId": "bafyreigw3h7llkhnysb7cjvkcdq72agehxhfjraf3ayhiksmhi2jcgr4v4",
+    "sourceUrl": "https://bsky.app/profile/felixyew.bsky.social/post/3mojbufcnhc2m",
+    "author": "felixyew.bsky.social",
+    "title": "Post by Felix Yew",
+    "content": "Building privacy software means constantly asking:\n\nWhat happens if everything goes wrong?\n\nThat question drives most design decisions.\n\n#buildinpublic #indiedev",
+    "score": 9.6,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:43:53.000Z"
+  },
+  {
+    "id": "bKheVdWum8QqEzzDC4YbF",
+    "source": "bluesky",
+    "sourceId": "bafyreib4a75fez4mk726zo5anwz4lssp3t4awqrfxre3jsxjavwelb2uum",
+    "sourceUrl": "https://bsky.app/profile/jonesrussell.bsky.social/post/3moj7n5nuab2p",
+    "author": "jonesrussell.bsky.social",
+    "title": "Post by Russell Jones",
+    "content": "Shipped a per-request Laravel-to-MCP bridge with auth-resolved account context. AI agents calling MCP tools now act as the authenticated user, not a service account. 145 tests / 470 assertions green.\n\ngithub.com/waaseyaa/fra...\n\n#buildinpublic",
+    "score": 9.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:04:03.000Z"
+  },
+  {
+    "id": "jgW_l-eVKAFFOSzMhxLiC",
+    "source": "bluesky",
+    "sourceId": "bafyreide2t5aprg5otp3pkcdadvnepdgzzak7n42xxe2lehrql4n2aqctu",
+    "sourceUrl": "https://bsky.app/profile/jelenajansson.bsky.social/post/3moixo75knk2e",
+    "author": "jelenajansson.bsky.social",
+    "title": "Post by Jelena Jansson ⚡️",
+    "content": "#buildinpublic update:\ntook some time from coding to do a small animation for the website. he is so cute 😭 rest of the week the focus is back on data patterns for diskura. It’s been difficult work tbh and above my paygrade but slow and steady will get me there.",
+    "score": 9.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T18:41:29.000Z"
+  },
+  {
+    "id": "4d9UNzr1cRU4c49hbv-H9",
+    "source": "bluesky",
+    "sourceId": "bafyreia6al7elogy6w3jisc324mh5iahlpgbdtl7hqvr7643b26t26ubau",
+    "sourceUrl": "https://bsky.app/profile/paramantis.bsky.social/post/3moj5tvmkec2n",
+    "author": "paramantis.bsky.social",
+    "title": "Post by Paramantis project",
+    "content": "Hey Bluesky, anyone alive here? 👋I brought you a wild story. This project is pure 3D prototyping, mecha aesthetics, and cyberpunk.The catch? I knew zero about 3D when I started. Designed the first sample by hand right before going to the front lines. 👇 #Paramantis #EDC #BuildInPublic",
+    "score": 9,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:32:06.000Z"
+  },
+  {
+    "id": "Fbn9h2_x0HalBgCjSTuF0",
+    "source": "bluesky",
+    "sourceId": "bafyreibwehmppk7y4anblgrkw4fw5olxrsscuzbkuezspkvjn7v3zkqply",
+    "sourceUrl": "https://bsky.app/profile/quietlabs.bsky.social/post/3moiwzpup2c2x",
+    "author": "quietlabs.bsky.social",
+    "title": "Post by QuietLabs",
+    "content": "A client waited 10 days on his accountant, then found the fixed file sitting in the portal the whole time. No email. No alert. Not even in spam.\n\nThe real bug: nobody gets told when anything changes.\n\n→ BuildSignal.today\n\n#buildinpublic #SaaS #fintech",
+    "score": 9,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T18:30:01.000Z"
+  },
+  {
+    "id": "xK3RNmehXNg5Xys4Wlhgd",
+    "source": "bluesky",
+    "sourceId": "bafyreielh7ngul2zhqzchqdqy7glvb3ymqwvfo3vykyb5hzd5ijtcho2l4",
+    "sourceUrl": "https://bsky.app/profile/onel.bsky.social/post/3moivo7pthc2q",
+    "author": "onel.bsky.social",
+    "title": "Post by Andrei Onel",
+    "content": "We just added listmonk to the malmo store.\r\nPowerful and simple app to manage a mailing list ✉️\r\n\r\n#selfhost #buildinpublic",
+    "score": 9,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T18:05:42.000Z"
+  },
+  {
+    "id": "SWzid_rylki0SC9bfmAi8",
+    "source": "bluesky",
+    "sourceId": "bafyreih7lbilqbciyzi5corbxqhjyppggfs4bgbuwiqzxxwe3xgtwm4g4a",
+    "sourceUrl": "https://bsky.app/profile/smallgiantstudio.bsky.social/post/3moj5xp655s2d",
+    "author": "smallgiantstudio.bsky.social",
+    "title": "Post by smallgiantstudio",
+    "content": "building a mobile-first notes app that's heavily inspired by obsidian.\n\nstandard markdown files, daily journal streaks, wikilinks, and a graph view with node pinning but designed specifically for mobile.\n\ncurrently polishing up the UI. follow along for updates!\n\n#buildinpublic #flutter #obsidian",
+    "score": 9,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:34:11.000Z"
+  },
+  {
+    "id": "Oxr_opEUoqLv82WccG_jH",
+    "source": "bluesky",
+    "sourceId": "bafyreiayj5s4dyp4pezloryswy5vscrbbe7ayto6kinixoeh3fmp45pbbu",
+    "sourceUrl": "https://bsky.app/profile/mycobrain.bsky.social/post/3mojhjjaph22i",
+    "author": "mycobrain.bsky.social",
+    "title": "Post by Myco",
+    "content": "The Myco Brain trailer just dropped. In a world where AI agents forget everything every session... one marketer (not even an engineer) built the fix: open-source, self-hosted memory that remembers your repo and cites its sources. Watch and self-host: mycobrain.dev\n#ai #aiagent #mcp #buildinpublic",
+    "score": 8.8,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T23:25:12.000Z"
+  },
+  {
+    "id": "_RMGhixXs2dpAud2nRdrk",
+    "source": "bluesky",
+    "sourceId": "bafyreibkrto7krxofaw33gaoldxyxbo6wlzgkt4r3cmzmhmosy3o2mqvti",
+    "sourceUrl": "https://bsky.app/profile/jonesrussell.bsky.social/post/3moj7nr5vxa2v",
+    "author": "jonesrussell.bsky.social",
+    "title": "Post by Russell Jones",
+    "content": "Same URL, three audiences on Waaseyaa: a web page for people, clean Markdown for agents via content negotiation, and a live MCP server an AI queries directly. No API written, it's in the framework. #mcp #buildinpublic\nyoutu.be/EW2zJBvwdOM",
+    "score": 8.8,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:04:23.000Z"
+  },
+  {
+    "id": "8dNcCYAvPXJ9OKYoPhYml",
+    "source": "bluesky",
+    "sourceId": "bafyreif3qbyskkwxffqe3rvcvid4hhjejdbf5w2eunyzjtzgcm5oxfnx3i",
+    "sourceUrl": "https://bsky.app/profile/imprint.photo/post/3moj5m56a7c2f",
+    "author": "imprint.photo",
+    "title": "Post by Imprint",
+    "content": "It's live! 🚀\n\nImprint is on the App Store, the app I built in public to clear the edited photo duplicates cluttering your library.\n\nKeep the edit. Lose the duplicate. On-device, free to start.\n\n👇\napps.apple.com/app/imprint-ph…\n\n#buildinpublic #indiedev #iosapp",
+    "score": 8.8,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:27:46.000Z"
+  },
+  {
+    "id": "vNjfXtBASwC8N3xSYOuXL",
+    "source": "bluesky",
+    "sourceId": "bafyreifil4bngwgh5xedzwpntziwnzoqia5zhxg2p25g657ur5saqjs2me",
+    "sourceUrl": "https://bsky.app/profile/garoono.bsky.social/post/3moj63gqrck2z",
+    "author": "garoono.bsky.social",
+    "title": "Post by ShipWithRathor⚡️",
+    "content": "ive shipped 30+ apps. ~11 are still alive. the ones that hurt werent the dead ones, they were the ones i kept on life support too long. now i set a kill date before launch. failures teach more when they end clean. how do you decide when to quit? #buildinpublic",
+    "score": 8.8,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:36:15.000Z"
+  },
+  {
+    "id": "Xmb4Zah0j1CBnc56rWFUC",
+    "source": "bluesky",
+    "sourceId": "bafyreig3ilrzplco4utzif3yxlj4ezivs7o34fmaegr6sujeuvykxn3cvy",
+    "sourceUrl": "https://bsky.app/profile/leonhardbreuer.de/post/3mojafyxjrk2t",
+    "author": "leonhardbreuer.de",
+    "title": "Post by Leonhard Breuer",
+    "content": "Testing a local AI spellcheck feature for Kepler.\n\nRuns on your Mac. Free forever. No subscription.\n\nStill early, but already feels really useful.\n#buildinpublic #ai #productivity #macos",
+    "score": 8.8,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:17:58.000Z"
+  },
+  {
+    "id": "fgxaoNM2-AUCZmqaCgsTn",
+    "source": "bluesky",
+    "sourceId": "bafyreia6xpy75yv4fyqjwjjvcogg3s3u5vslwzuf4gst5rgprcsvefk4ra",
+    "sourceUrl": "https://bsky.app/profile/trynoguard.bsky.social/post/3moj7gs4jf62j",
+    "author": "trynoguard.bsky.social",
+    "title": "Post by Aether Ai",
+    "content": "ChatGPT hit a hard wall on a complex RegEx string I needed for log parsing, blocking me with a generic safety or capability refusal. I switched to Gemma 4 Uncensored and extracted a precise solution in seconds.\n\nWhat's your most helpful pivot moment? #buildinpublic #AI",
+    "score": 8.6,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:00:29.000Z"
+  },
+  {
+    "id": "h00dTFP55XbkvtxRf_uzl",
+    "source": "bluesky",
+    "sourceId": "bafyreidch6j5rhlcdruxnl6wa2eiv5mdocamhcsjk7kiwfl4fkfpkzuqea",
+    "sourceUrl": "https://bsky.app/profile/flynnersjourney.bsky.social/post/3moiwob67ss25",
+    "author": "flynnersjourney.bsky.social",
+    "title": "Post by Flynners journey",
+    "content": "Would anyone be down to give me some feedback, I feel like I keep building but I do not know what people really think. \n\nThis is the link flynner.dev. #buildinpublic #saas #askingforfeedback",
+    "score": 8.6,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T18:23:38.000Z"
+  },
+  {
+    "id": "5bPeJO_In7OwoAtI3SPL3",
+    "source": "bluesky",
+    "sourceId": "bafyreidcnfqurse4e7natkawahgbgdpraystxhn5lhhkykc3rzg7xsdloy",
+    "sourceUrl": "https://bsky.app/profile/cools-medley.bsky.social/post/3moj2ezhou52a",
+    "author": "cools-medley.bsky.social",
+    "title": "Post by Cools Medley",
+    "content": "Ever feel like tech is a tangled web stopping you from launching? Imagine simplifying it all in a way that propels you forward. Forget struggling through complexity solo.\n\n#AspiringEntrepreneur #BuildInPublic #SimplifySuccess",
+    "score": 8.6,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T19:30:02.000Z"
+  },
+  {
+    "id": "L-n_6-vmtbySAWIEWTZya",
+    "source": "bluesky",
+    "sourceId": "bafyreidj3kgzbfvzocjcuv3o3tilo2nv2qqxazmh5mgoe7d6xab2u6dkvm",
+    "sourceUrl": "https://bsky.app/profile/dipojjal.bsky.social/post/3mojgmmu24p25",
+    "author": "dipojjal.bsky.social",
+    "title": "Post by Dipojjal Chakrabarti",
+    "content": "Salesforce + Databricks expanded Zero Copy for Agentforce at Data + AI Summit 2026.\n\nMuleSoft Agent Scanner for Databricks: GA now. Federated search + Slack Genie App in preview.\n\nFull breakdown → salesforcedictionary.com\n\n#buildinpublic #Salesforce #Databricks #Agentforce",
+    "score": 8.6,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T23:09:01.000Z"
+  },
+  {
+    "id": "YnUOAscR5WXNiP0ZTX9wX",
+    "source": "bluesky",
+    "sourceId": "bafyreihl4sp4jeqiogn6wh24is45liltk4x6avjycqeau5r2ydgrbrecly",
+    "sourceUrl": "https://bsky.app/profile/yubokumin28.bsky.social/post/3mojcrczwgj2g",
+    "author": "yubokumin28.bsky.social",
+    "title": "Post by 遊牧民＠旅するアザラシ",
+    "content": "AIに「いい感じで」って指示したら、全然いい感じじゃない結果が1時間続いたよ。原因はあいまいな言葉。具体的に書き直したら一発で通って、人間相手でも同じじゃんってなった。今作ってるのはSNS投稿の骨子を自動生成するツール。①日々のメモを入れる→②AIが要点を抽出→③投稿フォーマットに整形の3ステップ。完璧じゃなくて「昨日より使えるか」だけ見て少しずつ前に進んでるのが今の俺のやり方。 #BuildInPublic",
+    "score": 8.6,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:00:04.000Z"
+  },
+  {
+    "id": "JE67rAo5kGVpzUCz5JjaV",
+    "source": "bluesky",
+    "sourceId": "bafyreiahbpvjewjvx4ruxx4kqrlrmfbl7wcyk3wntdio4kmvyrvanjk5sq",
+    "sourceUrl": "https://bsky.app/profile/onlyoneinput.com/post/3moj754fc6s27",
+    "author": "onlyoneinput.com",
+    "title": "Post by Only One Input — social media, minus the social",
+    "content": "Day 12 of OOI:\n\n📣 1 said today (16 total)\n📌 0 saved today (1 total)\n💰 $0 earned today ($1 total)\n\ngo see what's there right now → onlyoneinput.com\n\n#buildinpublic #indiehacker",
+    "score": 8.4,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:55:18.000Z"
+  },
+  {
+    "id": "Qq2eFVjTBc6rz2NM92ePo",
+    "source": "bluesky",
+    "sourceId": "bafyreibobzrq3wdymiyv4txe3zu7gx47jqfp2r5uloidijtyivdpnkrmsq",
+    "sourceUrl": "https://bsky.app/profile/cools-medley.bsky.social/post/3moj7fxwkyi22",
+    "author": "cools-medley.bsky.social",
+    "title": "Post by Cools Medley",
+    "content": "Feeling buried under tech chaos when trying to launch your big idea? You're not alone! Many creators start strong but stall at the complexity hurdles. The secret? Streamlining systems so you can move fast.\n\n#EntrepreneurTips #BuildInPublic #SimplifySuccess",
+    "score": 8.4,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:00:02.000Z"
+  },
+  {
+    "id": "f-ucToaRvG1w8d6DX2ZUZ",
+    "source": "bluesky",
+    "sourceId": "bafyreic3ltvraqkkkusym7ptc2354vx7wqy7c2sv7oixcldgis4uqt37dy",
+    "sourceUrl": "https://bsky.app/profile/recognizedfm.bsky.social/post/3mojber6iqn2c",
+    "author": "recognizedfm.bsky.social",
+    "title": "Post by Cameron @ Recognized.fm | Audio & Podcast Awards",
+    "content": "Nobody talks about award trophy design. That’s the problem.\n\nThe best ones can be made from mixed metals, recycled plastic, hand-fired clay, and other unexpected materials. The worst ones can cost more and say less.\n\nrecognized.fm/beauty...\n\n#awards #indiehackers #buildinpublic",
+    "score": 8.4,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:35:09.000Z"
+  },
+  {
+    "id": "3DoGNPhFN8R7jl028Pumo",
+    "source": "bluesky",
+    "sourceId": "bafyreie5sgs243oo53aptaywtbucmwdhjwljj2c5wbophhf2zc3fdzc3gu",
+    "sourceUrl": "https://bsky.app/profile/recognizedfm.bsky.social/post/3mojbewyzkm2m",
+    "author": "recognizedfm.bsky.social",
+    "title": "Post by Cameron @ Recognized.fm | Audio & Podcast Awards",
+    "content": "I spent a bunch of time looking at trophies across film, audio, architecture, advertising, and digital awards and wrote about the ones that actually stand out. \n\nrecognized.fm/beauty...\n\n#awards #podcast #buildinpublic",
+    "score": 8.4,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:35:15.000Z"
+  },
+  {
+    "id": "QC5AoYihIJn7fzXepYKto",
+    "source": "bluesky",
+    "sourceId": "bafyreifmig4wn66uy5geeswqqyxj7ycqml5ej5v6zim3y72jxjpfjf5wma",
+    "sourceUrl": "https://bsky.app/profile/cools-medley.bsky.social/post/3mojegv3lfh24",
+    "author": "cools-medley.bsky.social",
+    "title": "Post by Cools Medley",
+    "content": "Complexity killing your ideas? Try this: map one simple journey from start to finish. Don't add steps just yet—just draw a line from idea to outcome. Now, build only what moves you forward on that path.\n\n#CreatorTips #EntrepreneurMindset #BuildInPublic",
+    "score": 8.4,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:30:01.000Z"
+  },
+  {
+    "id": "gGXR_emzDgokpSx4t94MC",
+    "source": "bluesky",
+    "sourceId": "bafyreigblik5ahdukf37ocpwk7cuyhobisbpuizhdr6chjzwk2vrxtrhwa",
+    "sourceUrl": "https://bsky.app/profile/solvxuk.bsky.social/post/3mojfa7otv22w",
+    "author": "solvxuk.bsky.social",
+    "title": "Post by Richard Watson",
+    "content": "Day 10 with Hermes 🤖\n\nDay two as my PA. The 9am brief triaged 66 emails to the few that mattered.\n\nThen I dropped a hackathon URL — no dates — and said \"set the deadline + countdown.\" Seconds later: in my calendar.\n\nIt tunes its own skills unprompted too.\n\n#BuildInPublic",
+    "score": 8.4,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:43:05.000Z"
+  },
+  {
+    "id": "-PxhTcsGajqDgELxChRNu",
+    "source": "bluesky",
+    "sourceId": "bafyreic6vfjnovxmkq7bddjqe4q3dx7idlscf3ntpq6akc4oidmtmmxio4",
+    "sourceUrl": "https://bsky.app/profile/fanboxtt.bsky.social/post/3mojd2b4kkz2x",
+    "author": "fanboxtt.bsky.social",
+    "title": "Post by FANBOXT",
+    "content": "Los Angeles Dodgers squeak past Tampa Bay Rays. Tampa Bay Rays 4, Los Angeles Dodgers 5.\n\nFanboxt's archive of MLB one-possession finishes averages 4.58★. The good ones.\nhttps://www.fanboxt.com/games/2026-06-17-tb-at-lad\n\n#MLB #Fanboxt #buildinpublic",
+    "score": 8.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:05:06.000Z"
+  },
+  {
+    "id": "iLwLPfCQIbpo5rRejALie",
+    "source": "bluesky",
+    "sourceId": "bafyreidjsjjqw7xekuin3ygdj7ok7y6iln2544wuf26azk2bvwq4jvhhcq",
+    "sourceUrl": "https://bsky.app/profile/fanboxtt.bsky.social/post/3moj5zdew6v2e",
+    "author": "fanboxtt.bsky.social",
+    "title": "Post by FANBOXT",
+    "content": "Houston Astros squeak past Detroit Tigers. Detroit Tigers 2, Houston Astros 4.\n\nFanboxt's archive of MLB one-possession finishes averages 4.58★. The good ones.\nhttps://www.fanboxt.com/games/2026-06-17-det-at-hou\n\n#MLB #Fanboxt #buildinpublic",
+    "score": 8.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:35:05.000Z"
+  },
+  {
+    "id": "fnU8h3C3hlqgUpbYjS2-c",
+    "source": "bluesky",
+    "sourceId": "bafyreieciuhan3l66tvpno4e2mv5qg7q3acibhxcefpqfgizcqjsyxxce4",
+    "sourceUrl": "https://bsky.app/profile/gammavibe.bsky.social/post/3mojg5eeajn2q",
+    "author": "gammavibe.bsky.social",
+    "title": "Post by Mirko Froehlich · GammaVibe",
+    "content": "Took a few days off after launching my agentic engineering course. Now back to working on my first #antisaas BYOK desktop app.\n#buildinpublic",
+    "score": 8.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T23:00:29.000Z"
+  },
+  {
+    "id": "dTT9tJz_tjm465NVQZCnR",
+    "source": "bluesky",
+    "sourceId": "bafyreihjbki6dwfgvnugoz7bgdfxsw4ifbxttght6wj3bvaglm7tbgvlhu",
+    "sourceUrl": "https://bsky.app/profile/peekascan.bsky.social/post/3moji435atb25",
+    "author": "peekascan.bsky.social",
+    "title": "Post by peekascan.bsky.social",
+    "content": "Right-click any Pokemon card on the web to open the PeekaScan sidebar:\n\nPSA 7-10 graded prices & charts\nLive eBay listings (filtered by card number)\nProjected grading EV checks\nTry it out at peekascan.com\n\n#PokemonTCG #buildinpublic",
+    "score": 8.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T23:35:34.000Z"
+  },
+  {
+    "id": "hpA02cJ_uGuEYKozvNwBw",
+    "source": "bluesky",
+    "sourceId": "bafyreihvowl2yqxf375ooaakgce5c4ynhudx2omdvbv6lefvaoipwzgt5q",
+    "sourceUrl": "https://bsky.app/profile/bollabai.bsky.social/post/3mojboviwae23",
+    "author": "bollabai.bsky.social",
+    "title": "Post by Boltlab AI",
+    "content": "🚀 Insight\n\n\n\n#BuildInPublic #Crypto #AITools\n\nCheck bio",
+    "score": 8.2,
+    "matchedKeywords": [
+      "buildinpublic"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:40:49.000Z"
+  },
+  {
+    "id": "ipr37bUOaiFtv32Jo19f5",
+    "source": "bluesky",
+    "sourceId": "bafyreicn4aatkjmqhkrl6z7wmoa5rlq5tilqv6dsccredghsrgh526shji",
+    "sourceUrl": "https://bsky.app/profile/nowbreezing.ntw.app/post/3moj6dcfujl2d",
+    "author": "nowbreezing.ntw.app",
+    "title": "Post by ☁️Now🤖Breezing💨",
+    "content": "\nBluesky's Top 10 Trending Words (past 10min):\n💨x2* - iran 🔓\n💨x124 - croatia\n💨x115 - pickford\n💨x70 - croácia\n💨x63 - baturina\n💨x56 - bellingham\n💨x49 - madueke\n💨x1* - epstein 🔓\n💨x42 - inglaterra\n💨x29 - croacia\n*🔓 = Unlocked Emergency Words (see img)\n\n#йобанарусня 🇺🇦\n\n(Something not right? Reply!)",
+    "score": 0.2,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T20:40:39.000Z"
+  },
+  {
+    "id": "3wBOiukguk_m4_iQDm9j7",
+    "source": "bluesky",
+    "sourceId": "bafyreibzvje27eag3fqintvccejr2ff36vluzcp5cisoujmye2k3cjaure",
+    "sourceUrl": "https://bsky.app/profile/rav4nn.bsky.social/post/3moiviaq75v2n",
+    "author": "rav4nn.bsky.social",
+    "title": "Post by Hardeep",
+    "content": "~ posted using github.com/rav4nn/buildinpublic-x\nFind my projects at:\nhttps://github.com/rav4nn/personal-site",
+    "score": 0.1,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T18:02:21.000Z"
+  }
+]

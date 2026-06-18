@@ -1,0 +1,248 @@
+[
+  {
+    "id": "GLMI_Qz0i3VllT-DZWjHB",
+    "source": "devto",
+    "sourceId": "3923361",
+    "sourceUrl": "https://dev.to/hafiz619/cashier-stripe-vs-cashier-paddle-for-a-bootstrapped-laravel-saas-the-numbers-nobody-shows-you-7oj",
+    "author": "hafiz619",
+    "title": "Cashier (Stripe) vs Cashier (Paddle) for a Bootstrapped Laravel SaaS: The Numbers Nobody Shows You",
+    "content": "Compare Laravel Cashier for Stripe vs Paddle with real fee math. See what you actually keep from a $100 subscription after processing, tax, and compliance.",
+    "score": 13,
+    "matchedKeywords": [
+      "stripe",
+      "bootstrapped"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T11:08:05.000Z"
+  },
+  {
+    "id": "SDqo7SRhpLXAzt0lHqzl4",
+    "source": "devto",
+    "sourceId": "3922480",
+    "sourceUrl": "https://dev.to/nayankyada/react-19-new-hooks-in-nextjs-app-router-what-actually-changed-for-me-1d4i",
+    "author": "nayankyada",
+    "title": "React 19 new hooks in Next.js App Router: what actually changed for me",
+    "content": "How useFormStatus, useActionState, and use() from React 19 changed the way I build forms and async UI in Next.js App Router. Concrete before/after code.",
+    "score": 10,
+    "matchedKeywords": [
+      "next.js",
+      "react"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T09:17:26.000Z"
+  },
+  {
+    "id": "viWBIrZHA8OihQP8bLIi0",
+    "source": "devto",
+    "sourceId": "3927107",
+    "sourceUrl": "https://dev.to/guadalupe182/building-the-frontend-of-pos-lite-with-react-nextjs-and-material-ui-4id8",
+    "author": "guadalupe182",
+    "title": "Building the Frontend of POS Lite with React, Next.js and Material UI",
+    "content": "Introduction   In the previous posts, I shared an overview of POS Lite and how I designed...",
+    "score": 10,
+    "matchedKeywords": [
+      "next.js",
+      "react"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:35:08.000Z"
+  },
+  {
+    "id": "H_lBK1m05Pr-LXzR0QLXc",
+    "source": "devto",
+    "sourceId": "3926953",
+    "sourceUrl": "https://dev.to/davidivanda/i-built-a-fastest-click-wins-platform-because-drawing-names-from-a-hat-isnt-fair-g9a",
+    "author": "davidivanda",
+    "title": "My wife said \"this is too good to keep to yourself\" — so I translated my Croatian side project into a product",
+    "content": "The problem   For years I had a recurring problem at work. When equipment gets  written off...",
+    "score": 8,
+    "matchedKeywords": [
+      "side project"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T19:51:48.000Z"
+  },
+  {
+    "id": "Ke_ln55zPsjphKqaYOJpL",
+    "source": "devto",
+    "sourceId": "3911585",
+    "sourceUrl": "https://dev.to/apoorvdarshan/why-your-crossposting-tool-should-be-open-source-1gdo",
+    "author": "apoorvdarshan",
+    "title": "Why your crossposting tool should be open source",
+    "content": "It touches your social accounts — you should be able to read exactly what it does. Crossposter is...",
+    "score": 7,
+    "matchedKeywords": [
+      "open source"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-16T05:15:06.000Z"
+  },
+  {
+    "id": "cynDlAYtxDMKr41mIfsgW",
+    "source": "devto",
+    "sourceId": "3922798",
+    "sourceUrl": "https://dev.to/iurii_rogulia/building-a-react-product-configurator-with-zustand-and-motion-9b7",
+    "author": "iurii_rogulia",
+    "title": "Building a React Product Configurator with Zustand and Motion",
+    "content": "How to build a React product configurator with Zustand state, DaisyUI components, Motion animations, and live SVG preview — architecture, pricing logic,…",
+    "score": 5,
+    "matchedKeywords": [
+      "react"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T10:00:40.000Z"
+  },
+  {
+    "id": "iz2aJmsa5WtBfPlCWrQOr",
+    "source": "devto",
+    "sourceId": "3923808",
+    "sourceUrl": "https://dev.to/jtorchia/opentelemetry-en-nextjs-traces-que-sobreviven-el-edge-y-el-servidor-sin-perder-el-contexto-4fkj",
+    "author": "jtorchia",
+    "title": "OpenTelemetry en Next.js: traces que sobreviven el edge y el servidor sin perder el contexto",
+    "content": "OpenTelemetry en Next.js funciona, pero el propagador por defecto rompe silenciosamente el trace en la frontera edge/node. Esto es lo que tenés que configurar explícitamente para que el contexto no desaparezca entre Middleware, Server Components y Server Actions.",
+    "score": 5,
+    "matchedKeywords": [
+      "next.js"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T12:00:35.000Z"
+  },
+  {
+    "id": "Prlr5g14VOJ5s5agM-DCt",
+    "source": "devto",
+    "sourceId": "3923811",
+    "sourceUrl": "https://dev.to/jtorchia/opentelemetry-in-nextjs-traces-that-survive-the-edgeserver-boundary-without-losing-context-3d09",
+    "author": "jtorchia",
+    "title": "OpenTelemetry in Next.js: traces that survive the edge/server boundary without losing context",
+    "content": "OpenTelemetry in Next.js works, but the default propagator silently breaks the trace at the edge/node boundary. Here's what you need to configure explicitly so context doesn't vanish between Middleware, Server Components, and Server Actions.",
+    "score": 5,
+    "matchedKeywords": [
+      "next.js"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T12:00:40.000Z"
+  },
+  {
+    "id": "47LPYMiRUoJP4wSxh3Hff",
+    "source": "devto",
+    "sourceId": "3924089",
+    "sourceUrl": "https://dev.to/erickeduardoramos03/como-solucionar-el-error-text-content-does-not-match-server-rendered-html-en-nextjs-app-router-4kgp",
+    "author": "erickeduardoramos03",
+    "title": "Cómo solucionar el error \\\"Text content does not match server-rendered HTML\\\" en Next.js App Router",
+    "content": "Cómo solucionar el error \"Text content does not match server-rendered HTML\" en Next.js App...",
+    "score": 5,
+    "matchedKeywords": [
+      "next.js"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T12:47:36.000Z"
+  },
+  {
+    "id": "y_gUxBZ11q2FQ6YR1U1wM",
+    "source": "devto",
+    "sourceId": "3927491",
+    "sourceUrl": "https://dev.to/apurbalabs/traffic-vs-truth-building-a-global-auction-platform-with-dynamodb-and-aurora-dsql-5a3f",
+    "author": "apurbalabs",
+    "title": "Traffic vs Truth: Building a Global Auction Platform with DynamoDB and Aurora DSQL",
+    "content": "This article was created as part of my submission to the H0: Hack the Zero Stack with Vercel v0 and...",
+    "score": 5,
+    "matchedKeywords": [
+      "vercel"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T21:49:54.000Z"
+  },
+  {
+    "id": "oNW2Kq2YNjr8yRuwC_V59",
+    "source": "devto",
+    "sourceId": "3927743",
+    "sourceUrl": "https://dev.to/mahdi_benrhouma_fe1c6005/supabase-realtime-gotchas-7-issues-and-how-to-fix-them-1hmp",
+    "author": "mahdi_benrhouma_fe1c6005",
+    "title": "Supabase Realtime Gotchas: 7 Issues and How to Fix Them",
+    "content": "Avoid common Supabase Realtime pitfalls that cause memory leaks, missed updates, and performance issues. Learn real-world solutions from production applications.",
+    "score": 5,
+    "matchedKeywords": [
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:55:08.000Z"
+  },
+  {
+    "id": "C2lIzyofRVSM1LR8OZ-OE",
+    "source": "devto",
+    "sourceId": "3922081",
+    "sourceUrl": "https://dev.to/gxlbfc_d039fe229d0c50aa9e/building-an-ai-clothes-changer-provider-abstraction-async-jobs-and-a-credit-system-that-wont-2cc1",
+    "author": "gxlbfc_d039fe229d0c50aa9e",
+    "title": "Building an AI Clothes Changer: provider abstraction, async jobs, and a credit system that won't lose money",
+    "content": "I recently launched Dressora, an AI clothes changer that swaps outfits onto a single photo for...",
+    "score": 1.4,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T08:16:53.000Z"
+  },
+  {
+    "id": "9VKFyAiSBhP6nRuA1lG_P",
+    "source": "devto",
+    "sourceId": "3924569",
+    "sourceUrl": "https://dev.to/shreyvijayvargiya/i-built-a-crm-template-nobody-asked-for-until-10-businesses-bought-it-33p8",
+    "author": "shreyvijayvargiya",
+    "title": "I built a CRM Template Nobody Asked For Until 10+ Businesses Bought It",
+    "content": "I Built a CRM Template Nobody Asked For — Then 10+ Businesses Bought It   How shipping...",
+    "score": 1,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T13:58:27.000Z"
+  },
+  {
+    "id": "bytGXxrvmDRlijxpF_UkO",
+    "source": "devto",
+    "sourceId": "3881752",
+    "sourceUrl": "https://dev.to/shi_warren_01ffb98ae5d415/ai-image-generation-is-easy-building-the-handoff-layer-is-harder-16p0",
+    "author": "shi_warren_01ffb98ae5d415",
+    "title": "AI image generation is easy. Building the handoff layer is harder.",
+    "content": "AI image generation is easy. Building the handoff layer is harder.  A few days ago, I launched and...",
+    "score": 0.2,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T12:05:35.000Z"
+  },
+  {
+    "id": "9EEX2j9etebwf_afK-sBX",
+    "source": "devto",
+    "sourceId": "3920420",
+    "sourceUrl": "https://dev.to/velobasex/the-boring-80-nobody-warns-you-about-when-an-ai-demo-becomes-a-real-product-3dnm",
+    "author": "velobasex",
+    "title": "The boring 80% nobody warns you about when an AI demo becomes a real product",
+    "content": "This month the front page filled up with AI agents going off the rails — one reportedly ran its...",
+    "score": 0.2,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T04:55:33.000Z"
+  },
+  {
+    "id": "qTDVfYOctdgHKonvQWscd",
+    "source": "devto",
+    "sourceId": "3921673",
+    "sourceUrl": "https://dev.to/calcruxhq/building-a-calculator-platform-for-9-currencies-without-writing-a-single-hardcoded-and-what-i-3nnp",
+    "author": "calcruxhq",
+    "title": "Building a calculator platform for 9 currencies without writing a single hardcoded $ — and what I learned about building for AI search along the way",
+    "content": "Building a calculator platform for 9 currencies without writing a single hardcoded $ — and...",
+    "score": 0.2,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T07:28:04.000Z"
+  },
+  {
+    "id": "8SZ630jCpg1MfbteWJtEg",
+    "source": "devto",
+    "sourceId": "3925039",
+    "sourceUrl": "https://dev.to/tejas_h/solo-build-challenge-how-i-built-beacon-ai-for-hackhazards-26-23e",
+    "author": "tejas_h",
+    "title": "Solo Build Challenge: How I Built Beacon AI for HACKHAZARDS '26",
+    "content": "When preparing for placements and technical interviews, most students face a major roadblock: generic...",
+    "score": 0.2,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T15:04:25.000Z"
+  }
+]

@@ -1,0 +1,213 @@
+[
+  {
+    "id": "tIIYDeJZTuXveaq4lv1kE",
+    "source": "github",
+    "sourceId": "1266847853",
+    "sourceUrl": "https://github.com/azzam-azhari/bmh-nextjs-supabase",
+    "author": "azzam-azhari",
+    "title": "azzam-azhari/bmh-nextjs-supabase",
+    "content": "The official global web portal and integrated back-office management system for Laznas BMH. Built with Next.js 15, React 19, Tailwind CSS, and powered by Supabase Ecosystem (Auth & PostgreSQL RLS) for secure, scalable, and high-performance digital transformation.",
+    "score": 35,
+    "matchedKeywords": [
+      "next.js",
+      "nextjs",
+      "react",
+      "supabase",
+      "postgres",
+      "tailwind"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-12T02:21:39.000Z"
+  },
+  {
+    "id": "24aRYngs-S2PbKVBbPCy8",
+    "source": "github",
+    "sourceId": "1272638574",
+    "sourceUrl": "https://github.com/Techvenom18/learning-dashboard",
+    "author": "Techvenom18",
+    "title": "Techvenom18/learning-dashboard",
+    "content": "Next-Gen Student Learning Dashboard built with Next.js, Supabase, Tailwind CSS & Framer Motion",
+    "score": 25,
+    "matchedKeywords": [
+      "next.js",
+      "supabase",
+      "tailwind"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T20:00:27.000Z"
+  },
+  {
+    "id": "rocw4JBHT9Xl85Lo7-598",
+    "source": "github",
+    "sourceId": "1267673282",
+    "sourceUrl": "https://github.com/AskTiba/curio",
+    "author": "AskTiba",
+    "title": "AskTiba/curio",
+    "content": "A personalized front page for your tech feeds. Built with Next.js, Supabase, and Drizzle.",
+    "score": 20,
+    "matchedKeywords": [
+      "next.js",
+      "supabase",
+      "drizzle"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-12T18:58:19.000Z"
+  },
+  {
+    "id": "fd0BDq_q5zt61agG9sbOt",
+    "source": "github",
+    "sourceId": "1272529437",
+    "sourceUrl": "https://github.com/Bekaidarchik/brightsat-case-study",
+    "author": "Bekaidarchik",
+    "title": "Bekaidarchik/brightsat-case-study",
+    "content": "Sanitized case study for a full-stack SAT prep platform with realistic practice-test flows, targeted practice, completed-test tracking, and a Next.js/Supabase architecture.",
+    "score": 20,
+    "matchedKeywords": [
+      "next.js",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T17:41:31.000Z"
+  },
+  {
+    "id": "vWkE7FvmG8ITin4S4Nbuv",
+    "source": "github",
+    "sourceId": "1272733681",
+    "sourceUrl": "https://github.com/ninivemacedo/nextjs-supabase-starter",
+    "author": "ninivemacedo",
+    "title": "ninivemacedo/nextjs-supabase-starter",
+    "content": "No description provided.",
+    "score": 20,
+    "matchedKeywords": [
+      "nextjs",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:18:21.000Z"
+  },
+  {
+    "id": "YpVOFoNctF3pMw0AUjhbf",
+    "source": "github",
+    "sourceId": "1272750706",
+    "sourceUrl": "https://github.com/mythopoeic/logic-foundations-app",
+    "author": "mythopoeic",
+    "title": "mythopoeic/logic-foundations-app",
+    "content": "Full-stack logic learning platform with Next.js, Supabase, RLS, PWA/offline support, spaced repetition, and deterministic exercise generation.",
+    "score": 20,
+    "matchedKeywords": [
+      "next.js",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-17T22:48:00.000Z"
+  },
+  {
+    "id": "4xcYU5WiC5_VThpPjCBKt",
+    "source": "github",
+    "sourceId": "1265848954",
+    "sourceUrl": "https://github.com/AbhijeetP21/Pact",
+    "author": "AbhijeetP21",
+    "title": "AbhijeetP21/Pact",
+    "content": "Serverless, end-to-end encrypted P2P video calling for small groups. Audio and video never touch a server (WebRTC mesh, DTLS-SRTP). On-device noise suppression and background blur, ephemeral chat. Built with Next.js 15, React 19, and Supabase.",
+    "score": 19,
+    "matchedKeywords": [
+      "next.js",
+      "react",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-11T06:07:38.000Z"
+  },
+  {
+    "id": "W7qCw6IKaH-Zg0e18eyea",
+    "source": "github",
+    "sourceId": "1270513371",
+    "sourceUrl": "https://github.com/ViniciusBenevides/savan-recupera",
+    "author": "ViniciusBenevides",
+    "title": "ViniciusBenevides/savan-recupera",
+    "content": "WhatsApp debt-recovery platform with an AI negotiator bot, Pix payments with automatic split, and a no-code operations dashboard. Next.js + Supabase Edge Functions + n8n. (Real case, client anonymized.)",
+    "score": 18,
+    "matchedKeywords": [
+      "next.js",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-15T19:36:57.000Z"
+  },
+  {
+    "id": "PXyTndH-vzlTBkSAuJRSK",
+    "source": "github",
+    "sourceId": "1267890471",
+    "sourceUrl": "https://github.com/zivavu/Clonagram",
+    "author": "zivavu",
+    "title": "zivavu/Clonagram",
+    "content": "Next.js + Supabase Instagram clone",
+    "score": 16,
+    "matchedKeywords": [
+      "next.js",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-13T00:24:06.000Z"
+  },
+  {
+    "id": "Oh1WkZNd9w1ZD7kb98yA1",
+    "source": "github",
+    "sourceId": "1267196881",
+    "sourceUrl": "https://github.com/eugnmueller-87/DIGITNEWS",
+    "author": "eugnmueller-87",
+    "title": "eugnmueller-87/DIGITNEWS",
+    "content": "Aushang — privacy-by-construction digitization for old-school German orgs (Kitas, Vereine, Kirchen). Photograph the notice board; local OCR + PII redaction → LLM extraction on redacted text only (Claude default; Mistral-EU/OpenAI/Gemini optional) → admin review → private feed, calendar, ICS & email. Next.js 16 + Supabase EU + FastAPI.",
+    "score": 15.2,
+    "matchedKeywords": [
+      "next.js",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-12T10:06:43.000Z"
+  },
+  {
+    "id": "sk9JFzI8UHjOcQDtdhXGx",
+    "source": "github",
+    "sourceId": "1265796924",
+    "sourceUrl": "https://github.com/Deytosax777/agente-logistica-ia",
+    "author": "Deytosax777",
+    "title": "Deytosax777/agente-logistica-ia",
+    "content": "Agente logistico con LangGraph, Supabase y FastAPI. Frontend Next.js para gestion inteligente de operaciones.",
+    "score": 14,
+    "matchedKeywords": [
+      "next.js",
+      "supabase"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-11T04:57:23.000Z"
+  },
+  {
+    "id": "XrFuCkExnbACFbpUqdBwI",
+    "source": "github",
+    "sourceId": "1268273667",
+    "sourceUrl": "https://github.com/jezreal-dev/edupilot",
+    "author": "jezreal-dev",
+    "title": "jezreal-dev/edupilot",
+    "content": "EduPilot: The intelligent copilot for modern teachers. AI-powered curriculum analysis, lesson planning, and timetable generation built on Next.js 16.",
+    "score": 1,
+    "matchedKeywords": [
+      "next.js"
+    ],
+    "status": "new",
+    "createdAt": "2026-06-13T10:40:12.000Z"
+  },
+  {
+    "id": "pazU_9MnLPq-d4Lk_lNrd",
+    "source": "github",
+    "sourceId": "1271757496",
+    "sourceUrl": "https://github.com/pedrotescaro/DevDeck",
+    "author": "pedrotescaro",
+    "title": "pedrotescaro/DevDeck",
+    "content": "Rede social para devs — posts, quizzes gerados por IA, XP e trilhas por linguagem.",
+    "score": 0.2,
+    "matchedKeywords": [],
+    "status": "new",
+    "createdAt": "2026-06-17T01:42:38.000Z"
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "name": "leads_gen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "leads": "tsx src/index.ts"
+  },
+  "scripts": {
+    "leads": "tsx src/index.ts",
+    "setup": "tsx src/index.ts setup",
+    "fetch": "tsx src/index.ts fetch",
+    "review": "tsx src/index.ts review",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "typecheck": "tsc --noEmit",
+    "deploy-listener": "tsx src/deploy/listener.ts"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0",
+  "dependencies": {
+    "@clack/prompts": "^1.5.1",
+    "@libsql/client": "^0.17.4",
+    "commander": "^15.0.0",
+    "dotenv": "^17.4.2",
+    "drizzle-orm": "^0.45.2",
+    "nanoid": "^5.1.11",
+    "node-fetch": "^3.3.2",
+    "snoowrap": "^1.23.0",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "@types/node-fetch": "^2.6.13",
+    "@types/snoowrap": "^1.19.0",
+    "drizzle-kit": "^0.31.10",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}

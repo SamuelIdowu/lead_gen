@@ -1,0 +1,13 @@
+# Active Plan: Lead Generation Bot (Lite/CLI)
+
+## Current Phase
+- Phase 01: Core Ingestion & SQLite Setup
+
+## Status
+- [x] Phase 01: Completed
+- [x] Phase 02: Completed
+- [/] Phase 03: In Progress
+
+## Next Steps
+1. Document automation options (Cron, GitHub Actions).
+2. Final project check and cleanup.
