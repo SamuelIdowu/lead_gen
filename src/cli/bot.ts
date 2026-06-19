@@ -125,8 +125,8 @@ ${l.content.slice(0, 300)}${l.content.length > 300 ? '...' : ''}
       'Welcome to the Leads Bot! Select an action below or use the menu:\n\nType /help to see all commands.',
       Markup.keyboard([
         ['🔍 Review Next Lead', '🚀 Fetch New Leads'],
-        ['📊 Export Leads', '⚙️ Setup Database'],
-        ['❓ Help']
+        ['📊 Export Leads', '🧹 Clear Database'],
+        ['⚙️ Setup Database', '❓ Help']
       ]).resize()
     );
   });
@@ -138,6 +138,7 @@ ${l.content.slice(0, 300)}${l.content.length > 300 ? '...' : ''}
       '*/review* - Fetch the highest-scoring new lead for review\n' +
       '*/fetch* - Scan all sources for new leads now\n' +
       '*/export* - Choose a format to download all leads\n' +
+      '*/clear* - Delete all leads from the database\n' +
       '*/setup* - Initialize the database (if needed)\n' +
       '*/help* - Show this message\n\n' +
       'You can also use the *Menu* button next to the chat input.',
@@ -165,6 +166,37 @@ ${l.content.slice(0, 300)}${l.content.length > 300 ? '...' : ''}
         Markup.button.callback('📊 CSV', 'export_csv'),
         Markup.button.callback('💻 JSON', 'export_json'),
         Markup.button.callback('📝 Markdown', 'export_md')
+      ])
+    });
+  });
+
+  bot.hears('🧹 Clear Database', async (ctx: Context) => {
+    await ctx.reply('⚠️ Are you sure you want to delete ALL leads? This cannot be undone.', {
+      ...Markup.inlineKeyboard([
+        Markup.button.callback('✅ Yes, Clear DB', 'confirm_clear_db'),
+        Markup.button.callback('❌ Cancel', 'cancel_clear_db')
+      ])
+    });
+  });
+
+  bot.action('confirm_clear_db', async (ctx: Context) => {
+    try {
+      await db.delete(leads);
+      await ctx.editMessageText('✅ Database has been completely cleared.');
+    } catch (e: any) {
+      await ctx.editMessageText(`❌ Failed to clear database: ${e.message}`);
+    }
+  });
+
+  bot.action('cancel_clear_db', async (ctx: Context) => {
+    await ctx.editMessageText('✅ Operation cancelled. Your database is safe.');
+  });
+
+  bot.command('clear', async (ctx: Context) => {
+    await ctx.reply('⚠️ Are you sure you want to delete ALL leads? This cannot be undone.', {
+      ...Markup.inlineKeyboard([
+        Markup.button.callback('✅ Yes, Clear DB', 'confirm_clear_db'),
+        Markup.button.callback('❌ Cancel', 'cancel_clear_db')
       ])
     });
   });
