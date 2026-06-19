@@ -11,12 +11,12 @@
     "setup": "tsx src/index.ts setup",
     "fetch": "tsx src/index.ts fetch",
     "review": "tsx src/index.ts review",
+    "bot": "tsx src/index.ts bot",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
     "typecheck": "tsc --noEmit",
     "deploy-listener": "tsx src/deploy/listener.ts"
   },
-
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -30,6 +30,7 @@
     "nanoid": "^5.1.11",
     "node-fetch": "^3.3.2",
     "snoowrap": "^1.23.0",
+    "telegraf": "^4.16.3",
     "zod": "^4.4.3"
   },
   "devDependencies": {

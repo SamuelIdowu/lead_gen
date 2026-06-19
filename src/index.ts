@@ -2,6 +2,7 @@ import { Command } from 'commander';
 import { runFetch } from './cli/fetch.js';
 import { runReview } from './cli/review.js';
 import { runExport } from './cli/export.js';
+import { runBot } from './cli/bot.js';
 import { intro, outro, note, select, isCancel } from '@clack/prompts';
 import { execSync } from 'child_process';
 import fs from 'fs';
@@ -39,6 +40,7 @@ async function interactiveMenu() {
       { value: 'fetch', label: '🚀 Fetch New Leads', hint: 'Scan sources for high-value matches' },
       { value: 'review', label: '👀 Review & Triage', hint: 'Go through "new" leads and mark status' },
       { value: 'export', label: '💾 Export Leads', hint: 'Generate readable JSON, CSV, and Markdown files' },
+      { value: 'bot', label: '🤖 Start Telegram Bot', hint: 'Start interactive Telegram Bot to review leads' },
       { value: 'setup', label: '⚙️  Run Setup', hint: 'Initialize DB and environment' },
       { value: 'exit', label: '❌ Exit', hint: 'Close the tool' }
     ],
@@ -58,6 +60,9 @@ async function interactiveMenu() {
       break;
     case 'export':
       await runExport();
+      break;
+    case 'bot':
+      await runBot();
       break;
     case 'setup':
       await runSetup();
@@ -101,6 +106,13 @@ program
   .action(async () => {
     await runExport();
     process.exit(0);
+  });
+
+program
+  .command('bot')
+  .description('Start the interactive Telegram Bot to review leads')
+  .action(async () => {
+    await runBot();
   });
 
 program
