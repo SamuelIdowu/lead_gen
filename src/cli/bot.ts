@@ -153,7 +153,7 @@ ${l.content.slice(0, 300)}${l.content.length > 300 ? '...' : ''}
   bot.hears('🚀 Fetch New Leads', async (ctx: Context) => {
     await ctx.reply('🚀 Fetching leads in the background. This might take a minute...');
     try {
-      await runFetch();
+      await runFetch(true);
       await ctx.reply('✅ Fetch complete! Use /review to see what we found.');
     } catch (e: any) {
       await ctx.reply(`❌ Fetch failed: ${e.message}`);
@@ -232,7 +232,7 @@ ${l.content.slice(0, 300)}${l.content.length > 300 ? '...' : ''}
   bot.command('fetch', async (ctx: Context) => {
     await ctx.reply('🚀 Fetching leads in the background. This might take a minute...');
     try {
-      await runFetch();
+      await runFetch(true);
       await ctx.reply('✅ Fetch complete! Use /review to see what we found.');
     } catch (e: any) {
       await ctx.reply(`❌ Fetch failed: ${e.message}`);
@@ -290,6 +290,12 @@ ${l.content.slice(0, 300)}${l.content.length > 300 ? '...' : ''}
   console.log('🤖 Telegram Interactive Bot is running. Press CTRL+C to stop.');
 
   // Enable graceful stop
-  process.once('SIGINT', () => bot.stop('SIGINT'));
-  process.once('SIGTERM', () => bot.stop('SIGTERM'));
+  process.once('SIGINT', () => {
+    bot.stop('SIGINT');
+    process.exit(0);
+  });
+  process.once('SIGTERM', () => {
+    bot.stop('SIGTERM');
+    process.exit(0);
+  });
 }

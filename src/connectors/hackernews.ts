@@ -4,8 +4,13 @@ import { RawLead } from '../scoring/scorer.js';
 const HN_API_BASE = 'https://hacker-news.firebaseio.com/v0';
 
 export async function fetchHackerNews(): Promise<RawLead[]> {
-  const response = await fetch(`${HN_API_BASE}/showstories.json`);
-  const ids = (await response.json() as number[]).slice(0, 50);
+  const showRes = await fetch(`${HN_API_BASE}/showstories.json`);
+  const askRes = await fetch(`${HN_API_BASE}/askstories.json`);
+  
+  const showIds = (await showRes.json() as number[]).slice(0, 50);
+  const askIds = (await askRes.json() as number[]).slice(0, 50);
+  
+  const ids = [...showIds, ...askIds];
 
   const leads: RawLead[] = [];
 
@@ -15,8 +20,12 @@ export async function fetchHackerNews(): Promise<RawLead[]> {
 
     if (!item || item.type !== 'story') continue;
 
-    // Filter for Show HN or Launch HN
-    if (!item.title.startsWith('Show HN:') && !item.title.startsWith('Launch HN:')) continue;
+    // Filter for Show HN, Launch HN, or Who is hiring
+    if (!item.title.startsWith('Show HN:') && 
+        !item.title.startsWith('Launch HN:') && 
+        !item.title.includes('Ask HN: Who is hiring?')) {
+      continue;
+    }
 
     leads.push({
       source: 'hackernews',

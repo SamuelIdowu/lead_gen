@@ -25,7 +25,7 @@ function getReddit() {
   return redditInstance;
 }
 
-const SUBREDDITS = ['SaaS', 'indiehackers', 'startups', 'forhire', 'webdev', 'Entrepreneur', 'SideProject', 'microsaas'];
+const SUBREDDITS = ['SaaS', 'indiehackers', 'startups', 'forhire', 'webdev', 'Entrepreneur', 'SideProject', 'microsaas', 'cofounder'];
 
 export async function fetchReddit(): Promise<RawLead[]> {
   const leads: RawLead[] = [];
